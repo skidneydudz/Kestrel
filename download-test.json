@@ -1,0 +1,475 @@
+{
+  "source_revision": "4839afc3ee6b70728618556179c4c522e5c3ac3e",
+  "gpu": "RTX 5090",
+  "scope": "One private download acceptance run per file. Same machine and developer as the original evaluation.",
+  "results": {
+    "Fast": {
+      "spot_checks": 12,
+      "matched_replies": 12,
+      "correct": 11,
+      "speed": {
+        "version": "2.2",
+        "layout_as_selected_by_user": "Fast",
+        "summary": {
+          "short_tps": 270.3722170819275,
+          "long_tps": 314.2988804979559,
+          "short_whole_tps": 221.15858482692275,
+          "matched": 24,
+          "total": 24
+        },
+        "samples": [
+          {
+            "tokens": 129,
+            "seconds": 0.6195099000178743,
+            "whole_tps": 208.22911788218082,
+            "decode_tps": 252.7795880482651,
+            "sha256": "1fdeb57f0718b6dde42fccd8742db242c4a169a8fe95af3d851686707044eccb",
+            "prompt": "Explanation",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.536465799988946,
+            "whole_tps": 240.46267255556288,
+            "decode_tps": 297.341810672248,
+            "sha256": "655beee9938430d7ae181e4a5ab3cc327395fdb67cd4f2bae952be02bc87f762",
+            "prompt": "Code",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.6647330000123475,
+            "whole_tps": 194.06287937804174,
+            "decode_tps": 222.06068849222527,
+            "sha256": "bf909afb994f7bac7ba0ebdc43c05adfd0e86a43569454cf35cc29bb5540e3e7",
+            "prompt": "Story",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.49325890000909567,
+            "whole_tps": 261.5259450921641,
+            "decode_tps": 312.2156824961644,
+            "sha256": "e22e6f2650f7ac0e2e9991b670015042362c63642a897d02173c5ae89a976545",
+            "prompt": "Maths",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.8364386000030208,
+            "whole_tps": 154.22530715289096,
+            "decode_tps": 176.24226702631103,
+            "sha256": "cb8f07336d57d4f87353ba9f0d0a3f98eff234cfc66fe3ed11fc776cffceead7",
+            "prompt": "French",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.4762104000255931,
+            "whole_tps": 270.8886660036554,
+            "decode_tps": 367.68930253935423,
+            "sha256": "dc935183b82c67718f127734aa62c366c4bce84756a193d798b6f452f5625bce",
+            "prompt": "Structured data",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.5911321000021417,
+            "whole_tps": 218.22533406582494,
+            "decode_tps": 263.5816629531854,
+            "sha256": "1fdeb57f0718b6dde42fccd8742db242c4a169a8fe95af3d851686707044eccb",
+            "prompt": "Explanation",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.5510675999976229,
+            "whole_tps": 234.09106251312264,
+            "decode_tps": 297.7194227034319,
+            "sha256": "655beee9938430d7ae181e4a5ab3cc327395fdb67cd4f2bae952be02bc87f762",
+            "prompt": "Code",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.7116417000070214,
+            "whole_tps": 181.2709963437039,
+            "decode_tps": 210.17924348608548,
+            "sha256": "bf909afb994f7bac7ba0ebdc43c05adfd0e86a43569454cf35cc29bb5540e3e7",
+            "prompt": "Story",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.5294735000061337,
+            "whole_tps": 243.63825573613335,
+            "decode_tps": 293.3754449336582,
+            "sha256": "e22e6f2650f7ac0e2e9991b670015042362c63642a897d02173c5ae89a976545",
+            "prompt": "Maths",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.737986499996623,
+            "whole_tps": 174.79994552825872,
+            "decode_tps": 198.34198496939644,
+            "sha256": "cb8f07336d57d4f87353ba9f0d0a3f98eff234cfc66fe3ed11fc776cffceead7",
+            "prompt": "French",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.4319451999908779,
+            "whole_tps": 298.64899529552434,
+            "decode_tps": 371.69539562328674,
+            "sha256": "dc935183b82c67718f127734aa62c366c4bce84756a193d798b6f452f5625bce",
+            "prompt": "Structured data",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.5893377000174951,
+            "whole_tps": 218.88978084410772,
+            "decode_tps": 258.5707099988081,
+            "sha256": "1fdeb57f0718b6dde42fccd8742db242c4a169a8fe95af3d851686707044eccb",
+            "prompt": "Explanation",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.512533600005554,
+            "whole_tps": 251.6908159749958,
+            "decode_tps": 293.64398419828314,
+            "sha256": "655beee9938430d7ae181e4a5ab3cc327395fdb67cd4f2bae952be02bc87f762",
+            "prompt": "Code",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.6567833000153769,
+            "whole_tps": 196.4118149730357,
+            "decode_tps": 223.5596991724798,
+            "sha256": "bf909afb994f7bac7ba0ebdc43c05adfd0e86a43569454cf35cc29bb5540e3e7",
+            "prompt": "Story",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.5480223000049591,
+            "whole_tps": 235.39188094869985,
+            "decode_tps": 296.9513765320255,
+            "sha256": "e22e6f2650f7ac0e2e9991b670015042362c63642a897d02173c5ae89a976545",
+            "prompt": "Maths",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.8078975999960676,
+            "whole_tps": 159.67370122231816,
+            "decode_tps": 177.9035457010581,
+            "sha256": "cb8f07336d57d4f87353ba9f0d0a3f98eff234cfc66fe3ed11fc776cffceead7",
+            "prompt": "French",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.498227499978384,
+            "whole_tps": 258.91786383850103,
+            "decode_tps": 369.40517109519976,
+            "sha256": "dc935183b82c67718f127734aa62c366c4bce84756a193d798b6f452f5625bce",
+            "prompt": "Structured data",
+            "matches_reference": true
+          },
+          {
+            "tokens": 513,
+            "seconds": 2.0793020999990404,
+            "whole_tps": 246.71739618799825,
+            "decode_tps": 262.18292892128625,
+            "sha256": "802a41d2bf69e0cb4a65253f455888e76e29731c924997840ba88db21af9f341",
+            "prompt": "Explanation",
+            "matches_reference": true
+          },
+          {
+            "tokens": 513,
+            "seconds": 1.459948900010204,
+            "whole_tps": 351.38216138689137,
+            "decode_tps": 382.98671290433333,
+            "sha256": "4984abee6b67d4390a87603f2c4f2f5128b0442f06fd3edffb76f87c04901a6c",
+            "prompt": "Code",
+            "matches_reference": true
+          },
+          {
+            "tokens": 513,
+            "seconds": 2.241491299995687,
+            "whole_tps": 228.8654879012857,
+            "decode_tps": 241.67495850931869,
+            "sha256": "cfead179094558034755f1b92e9dd70ffc6849726d0ae4caf6020e47bf79a873",
+            "prompt": "Story",
+            "matches_reference": true
+          },
+          {
+            "tokens": 513,
+            "seconds": 1.8370405999885406,
+            "whole_tps": 279.2534906431573,
+            "decode_tps": 298.068839930047,
+            "sha256": "4868cdac04d375e94cf4be2c8bccb6080e33f6656bb86c4c06b5c84e01719f98",
+            "prompt": "Maths",
+            "matches_reference": true
+          },
+          {
+            "tokens": 513,
+            "seconds": 2.1241274000203703,
+            "whole_tps": 241.51093761846883,
+            "decode_tps": 255.10076978650258,
+            "sha256": "2fe480730473e40029bbaecd992f28acb439c086a45563d83391b6c7ab6b2c69",
+            "prompt": "French",
+            "matches_reference": true
+          },
+          {
+            "tokens": 513,
+            "seconds": 1.2411156999878585,
+            "whole_tps": 413.3377734283907,
+            "decode_tps": 445.77907293624753,
+            "sha256": "d593651da1a97d58adeec89e5a72b713be85c39c03640c0a3d4e3b2ef7ca7fab",
+            "prompt": "Structured data",
+            "matches_reference": true
+          }
+        ]
+      }
+    },
+    "Compact": {
+      "spot_checks": 12,
+      "matched_replies": 12,
+      "correct": 11,
+      "speed": {
+        "version": "2.2",
+        "layout_as_selected_by_user": "Compact",
+        "summary": {
+          "short_tps": 275.46366960881926,
+          "long_tps": 308.54608190332675,
+          "short_whole_tps": 230.95458305668535,
+          "matched": 24,
+          "total": 24
+        },
+        "samples": [
+          {
+            "tokens": 129,
+            "seconds": 0.6087961999874096,
+            "whole_tps": 211.89356964230035,
+            "decode_tps": 245.23327815584574,
+            "sha256": "1fdeb57f0718b6dde42fccd8742db242c4a169a8fe95af3d851686707044eccb",
+            "prompt": "Explanation",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.514727200003108,
+            "whole_tps": 250.61819153761658,
+            "decode_tps": 299.80021126546137,
+            "sha256": "655beee9938430d7ae181e4a5ab3cc327395fdb67cd4f2bae952be02bc87f762",
+            "prompt": "Code",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.6682155000162311,
+            "whole_tps": 193.05149311392293,
+            "decode_tps": 222.01600943568042,
+            "sha256": "bf909afb994f7bac7ba0ebdc43c05adfd0e86a43569454cf35cc29bb5540e3e7",
+            "prompt": "Story",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.48903950001113117,
+            "whole_tps": 263.78237340146103,
+            "decode_tps": 316.4901245190834,
+            "sha256": "e22e6f2650f7ac0e2e9991b670015042362c63642a897d02173c5ae89a976545",
+            "prompt": "Maths",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.732565499987686,
+            "whole_tps": 176.09346877810708,
+            "decode_tps": 201.2910936553991,
+            "sha256": "cb8f07336d57d4f87353ba9f0d0a3f98eff234cfc66fe3ed11fc776cffceead7",
+            "prompt": "French",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.39299690001644194,
+            "whole_tps": 328.24686402005455,
+            "decode_tps": 401.38351881642035,
+            "sha256": "dc935183b82c67718f127734aa62c366c4bce84756a193d798b6f452f5625bce",
+            "prompt": "Structured data",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.5839658000040799,
+            "whole_tps": 220.90334742051456,
+            "decode_tps": 261.33489045372227,
+            "sha256": "1fdeb57f0718b6dde42fccd8742db242c4a169a8fe95af3d851686707044eccb",
+            "prompt": "Explanation",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.513337499985937,
+            "whole_tps": 251.29666155995614,
+            "decode_tps": 291.74321127222834,
+            "sha256": "655beee9938430d7ae181e4a5ab3cc327395fdb67cd4f2bae952be02bc87f762",
+            "prompt": "Code",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.7061150000081398,
+            "whole_tps": 182.68978848843736,
+            "decode_tps": 204.42386009742074,
+            "sha256": "bf909afb994f7bac7ba0ebdc43c05adfd0e86a43569454cf35cc29bb5540e3e7",
+            "prompt": "Story",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.5328945000073873,
+            "whole_tps": 242.0741816592435,
+            "decode_tps": 288.2551778962326,
+            "sha256": "e22e6f2650f7ac0e2e9991b670015042362c63642a897d02173c5ae89a976545",
+            "prompt": "Maths",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.7118258000118658,
+            "whole_tps": 181.22411409905294,
+            "decode_tps": 203.1962129305815,
+            "sha256": "cb8f07336d57d4f87353ba9f0d0a3f98eff234cfc66fe3ed11fc776cffceead7",
+            "prompt": "French",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.42576110002119094,
+            "whole_tps": 302.9868158307075,
+            "decode_tps": 399.241441261603,
+            "sha256": "dc935183b82c67718f127734aa62c366c4bce84756a193d798b6f452f5625bce",
+            "prompt": "Structured data",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.5794600000081118,
+            "whole_tps": 222.6210609846998,
+            "decode_tps": 250.23508413177223,
+            "sha256": "1fdeb57f0718b6dde42fccd8742db242c4a169a8fe95af3d851686707044eccb",
+            "prompt": "Explanation",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.547939200012479,
+            "whole_tps": 235.42758028091822,
+            "decode_tps": 276.1435687672994,
+            "sha256": "655beee9938430d7ae181e4a5ab3cc327395fdb67cd4f2bae952be02bc87f762",
+            "prompt": "Code",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.6320252000004984,
+            "whole_tps": 204.10578565522113,
+            "decode_tps": 225.7630969052818,
+            "sha256": "bf909afb994f7bac7ba0ebdc43c05adfd0e86a43569454cf35cc29bb5540e3e7",
+            "prompt": "Story",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.5712286999914795,
+            "whole_tps": 225.82898933811305,
+            "decode_tps": 280.8803844550262,
+            "sha256": "e22e6f2650f7ac0e2e9991b670015042362c63642a897d02173c5ae89a976545",
+            "prompt": "Maths",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.8187208000163082,
+            "whole_tps": 157.56287124674301,
+            "decode_tps": 187.80775528649485,
+            "sha256": "cb8f07336d57d4f87353ba9f0d0a3f98eff234cfc66fe3ed11fc776cffceead7",
+            "prompt": "French",
+            "matches_reference": true
+          },
+          {
+            "tokens": 129,
+            "seconds": 0.4426896999939345,
+            "whole_tps": 291.40050017375034,
+            "decode_tps": 359.55056179775283,
+            "sha256": "dc935183b82c67718f127734aa62c366c4bce84756a193d798b6f452f5625bce",
+            "prompt": "Structured data",
+            "matches_reference": true
+          },
+          {
+            "tokens": 513,
+            "seconds": 2.156079000007594,
+            "whole_tps": 237.93191251257173,
+            "decode_tps": 247.82079845731553,
+            "sha256": "802a41d2bf69e0cb4a65253f455888e76e29731c924997840ba88db21af9f341",
+            "prompt": "Explanation",
+            "matches_reference": true
+          },
+          {
+            "tokens": 513,
+            "seconds": 1.4727522000030149,
+            "whole_tps": 348.327437568214,
+            "decode_tps": 377.0211500028719,
+            "sha256": "4984abee6b67d4390a87603f2c4f2f5128b0442f06fd3edffb76f87c04901a6c",
+            "prompt": "Code",
+            "matches_reference": true
+          },
+          {
+            "tokens": 513,
+            "seconds": 2.2264721999817993,
+            "whole_tps": 230.4093444347491,
+            "decode_tps": 240.10211843224573,
+            "sha256": "cfead179094558034755f1b92e9dd70ffc6849726d0ae4caf6020e47bf79a873",
+            "prompt": "Story",
+            "matches_reference": true
+          },
+          {
+            "tokens": 513,
+            "seconds": 1.8454045999969821,
+            "whole_tps": 277.98781904024673,
+            "decode_tps": 290.4521239027916,
+            "sha256": "4868cdac04d375e94cf4be2c8bccb6080e33f6656bb86c4c06b5c84e01719f98",
+            "prompt": "Maths",
+            "matches_reference": true
+          },
+          {
+            "tokens": 513,
+            "seconds": 2.0951876000035554,
+            "whole_tps": 244.84680989861218,
+            "decode_tps": 258.7259364666122,
+            "sha256": "2fe480730473e40029bbaecd992f28acb439c086a45563d83391b6c7ab6b2c69",
+            "prompt": "French",
+            "matches_reference": true
+          },
+          {
+            "tokens": 513,
+            "seconds": 1.2620615999912843,
+            "whole_tps": 406.4777820698631,
+            "decode_tps": 437.1543641581235,
+            "sha256": "d593651da1a97d58adeec89e5a72b713be85c39c03640c0a3d4e3b2ef7ca7fab",
+            "prompt": "Structured data",
+            "matches_reference": true
+          }
+        ]
+      }
+    }
+  }
+}

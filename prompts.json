@@ -1,0 +1,29 @@
+{
+  "warmup": "Explain how a rainbow forms in the sky, using simple everyday language.",
+  "prompts": {
+    "Explanation": "Explain tides to a school class. Include the roles of the Moon and Sun and describe spring and neap tides.",
+    "Code": "Write a Python implementation of a least recently used cache with a fixed capacity. Include tests.",
+    "Story": "Write a short story about a clockmaker who hears a familiar tune on the last train home.",
+    "Maths": "Derive the sum of the first n squares, then demonstrate it for n equal to 25 and check your work.",
+    "French": "En français, explique comment préparer un jardin pour le printemps et donne des conseils pour les petits espaces.",
+    "Structured data": "Return a JSON array of twelve imaginary train services, each with origin, destination, departure time and number of stops."
+  },
+  "reference": {
+    "129": {
+      "Explanation": "1fdeb57f0718b6dde42fccd8742db242c4a169a8fe95af3d851686707044eccb",
+      "Code": "655beee9938430d7ae181e4a5ab3cc327395fdb67cd4f2bae952be02bc87f762",
+      "Story": "bf909afb994f7bac7ba0ebdc43c05adfd0e86a43569454cf35cc29bb5540e3e7",
+      "Maths": "e22e6f2650f7ac0e2e9991b670015042362c63642a897d02173c5ae89a976545",
+      "French": "cb8f07336d57d4f87353ba9f0d0a3f98eff234cfc66fe3ed11fc776cffceead7",
+      "Structured data": "dc935183b82c67718f127734aa62c366c4bce84756a193d798b6f452f5625bce"
+    },
+    "513": {
+      "Explanation": "802a41d2bf69e0cb4a65253f455888e76e29731c924997840ba88db21af9f341",
+      "Code": "4984abee6b67d4390a87603f2c4f2f5128b0442f06fd3edffb76f87c04901a6c",
+      "Story": "cfead179094558034755f1b92e9dd70ffc6849726d0ae4caf6020e47bf79a873",
+      "Maths": "4868cdac04d375e94cf4be2c8bccb6080e33f6656bb86c4c06b5c84e01719f98",
+      "French": "2fe480730473e40029bbaecd992f28acb439c086a45563d83391b6c7ab6b2c69",
+      "Structured data": "d593651da1a97d58adeec89e5a72b713be85c39c03640c0a3d4e3b2ef7ca7fab"
+    }
+  }
+}
