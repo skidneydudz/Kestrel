@@ -1,0 +1,1254 @@
+{
+  "author": "DudZ",
+  "weights": "Kestrel 2.2",
+  "reference": "4839afc3ee6b70728618556179c4c522e5c3ac3e",
+  "runs": {
+    "Kestrel-Windows-x64-cuda-13.5-Fast-final": {
+      "checks": {
+        "layout": "Fast",
+        "ready_including_checks_s": 21.33686549999402,
+        "questions": [
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "2fca346db656187102ce806ac732e06a62df0dbb2829e511a770556d398e1a6e"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "46db1ca7f3598c26c3e6c8d99e3ed95d2b1c76db040b8f8cd29af723ee086077"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "3f39d5c348e5b79d06e842c114e6cc571583bbf44e4b0ebfda1a01ec05745d43"
+          },
+          {
+            "same": true,
+            "reference_correct": false,
+            "finish": "stop",
+            "reply_sha256": "12f5046f739628718625b87cf2088ee68f1174fbfead60aa099d3bbc4f614f0b"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "5393f44a4c0c05ae0a25bc80b83ac9d462f074625eea50658e1f20cb5f2c2704"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "4523540f1504cd17100c4835e85b7eefd49911580f8efff0599a8f283be6b9e3"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "1bad6b8cf97131fceab8543e81f7757195fbb1d36b376ee994ad1cf17699c464"
+          }
+        ],
+        "speed": {
+          "short_tps": 264.0116630757575,
+          "long_tps": 291.24038530329005,
+          "short_whole_tps": 217.08311751188538,
+          "matched": 24,
+          "total": 24
+        },
+        "complete": true
+      },
+      "samples": [
+        {
+          "tokens": 129,
+          "seconds": 0.6416854999843054,
+          "whole_tps": 201.0330605930088,
+          "decode_tps": 245.25865207377686,
+          "sha256": "1fdeb57f0718b6dde42fccd8742db242c4a169a8fe95af3d851686707044eccb",
+          "prompt": "Explanation",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.5477762999944389,
+          "whole_tps": 235.49759272409125,
+          "decode_tps": 282.52827490001147,
+          "sha256": "655beee9938430d7ae181e4a5ab3cc327395fdb67cd4f2bae952be02bc87f762",
+          "prompt": "Code",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.6837528000178281,
+          "whole_tps": 188.66467529878702,
+          "decode_tps": 213.79977317180314,
+          "sha256": "bf909afb994f7bac7ba0ebdc43c05adfd0e86a43569454cf35cc29bb5540e3e7",
+          "prompt": "Story",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.5592384000192396,
+          "whole_tps": 230.67085521230655,
+          "decode_tps": 271.4734433224956,
+          "sha256": "e22e6f2650f7ac0e2e9991b670015042362c63642a897d02173c5ae89a976545",
+          "prompt": "Maths",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.8621836999955121,
+          "whole_tps": 149.62008676419129,
+          "decode_tps": 169.93278361847965,
+          "sha256": "cb8f07336d57d4f87353ba9f0d0a3f98eff234cfc66fe3ed11fc776cffceead7",
+          "prompt": "French",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.4351496000017505,
+          "whole_tps": 296.4497726746872,
+          "decode_tps": 381.35643717748565,
+          "sha256": "dc935183b82c67718f127734aa62c366c4bce84756a193d798b6f452f5625bce",
+          "prompt": "Structured data",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.5918436999781989,
+          "whole_tps": 217.96295205094157,
+          "decode_tps": 253.02093155190784,
+          "sha256": "1fdeb57f0718b6dde42fccd8742db242c4a169a8fe95af3d851686707044eccb",
+          "prompt": "Explanation",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.5335910999856424,
+          "whole_tps": 241.75815526809026,
+          "decode_tps": 280.1641586867305,
+          "sha256": "655beee9938430d7ae181e4a5ab3cc327395fdb67cd4f2bae952be02bc87f762",
+          "prompt": "Code",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.7367789999989327,
+          "whole_tps": 175.08642347323536,
+          "decode_tps": 210.1468072461246,
+          "sha256": "bf909afb994f7bac7ba0ebdc43c05adfd0e86a43569454cf35cc29bb5540e3e7",
+          "prompt": "Story",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.5599155000236351,
+          "whole_tps": 230.39190734058025,
+          "decode_tps": 297.31763743972346,
+          "sha256": "e22e6f2650f7ac0e2e9991b670015042362c63642a897d02173c5ae89a976545",
+          "prompt": "Maths",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 1.0054406999843195,
+          "whole_tps": 128.30194759572777,
+          "decode_tps": 139.8977434931155,
+          "sha256": "cb8f07336d57d4f87353ba9f0d0a3f98eff234cfc66fe3ed11fc776cffceead7",
+          "prompt": "French",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.4771875999867916,
+          "whole_tps": 270.33393156815197,
+          "decode_tps": 380.38632986627044,
+          "sha256": "dc935183b82c67718f127734aa62c366c4bce84756a193d798b6f452f5625bce",
+          "prompt": "Structured data",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.6329718999913894,
+          "whole_tps": 203.8005162658166,
+          "decode_tps": 236.0156139079576,
+          "sha256": "1fdeb57f0718b6dde42fccd8742db242c4a169a8fe95af3d851686707044eccb",
+          "prompt": "Explanation",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.5594527000212111,
+          "whole_tps": 230.58249606286483,
+          "decode_tps": 284.74564205693133,
+          "sha256": "655beee9938430d7ae181e4a5ab3cc327395fdb67cd4f2bae952be02bc87f762",
+          "prompt": "Code",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.6799961999931838,
+          "whole_tps": 189.70694248187428,
+          "decode_tps": 211.94965533343156,
+          "sha256": "bf909afb994f7bac7ba0ebdc43c05adfd0e86a43569454cf35cc29bb5540e3e7",
+          "prompt": "Story",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.526753500016639,
+          "whole_tps": 244.89633195778512,
+          "decode_tps": 294.01428266257494,
+          "sha256": "e22e6f2650f7ac0e2e9991b670015042362c63642a897d02173c5ae89a976545",
+          "prompt": "Maths",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.7787302999931853,
+          "whole_tps": 165.65427080611718,
+          "decode_tps": 186.23084768499052,
+          "sha256": "cb8f07336d57d4f87353ba9f0d0a3f98eff234cfc66fe3ed11fc776cffceead7",
+          "prompt": "French",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.4384101999748964,
+          "whole_tps": 294.2449788061195,
+          "decode_tps": 380.0159131663639,
+          "sha256": "dc935183b82c67718f127734aa62c366c4bce84756a193d798b6f452f5625bce",
+          "prompt": "Structured data",
+          "matches_reference": true
+        },
+        {
+          "tokens": 513,
+          "seconds": 2.1832988999958616,
+          "whole_tps": 234.96553770121554,
+          "decode_tps": 248.59437361015353,
+          "sha256": "802a41d2bf69e0cb4a65253f455888e76e29731c924997840ba88db21af9f341",
+          "prompt": "Explanation",
+          "matches_reference": true
+        },
+        {
+          "tokens": 513,
+          "seconds": 1.5448513999872375,
+          "whole_tps": 332.07077392960775,
+          "decode_tps": 357.50794617270986,
+          "sha256": "4984abee6b67d4390a87603f2c4f2f5128b0442f06fd3edffb76f87c04901a6c",
+          "prompt": "Code",
+          "matches_reference": true
+        },
+        {
+          "tokens": 513,
+          "seconds": 2.6041993999970146,
+          "whole_tps": 196.98952392070595,
+          "decode_tps": 210.2823985828938,
+          "sha256": "cfead179094558034755f1b92e9dd70ffc6849726d0ae4caf6020e47bf79a873",
+          "prompt": "Story",
+          "matches_reference": true
+        },
+        {
+          "tokens": 513,
+          "seconds": 1.9488001999852713,
+          "whole_tps": 263.2388892426618,
+          "decode_tps": 281.7906031639801,
+          "sha256": "4868cdac04d375e94cf4be2c8bccb6080e33f6656bb86c4c06b5c84e01719f98",
+          "prompt": "Maths",
+          "matches_reference": true
+        },
+        {
+          "tokens": 513,
+          "seconds": 2.213371299993014,
+          "whole_tps": 231.7731326875067,
+          "decode_tps": 243.9282355508252,
+          "sha256": "2fe480730473e40029bbaecd992f28acb439c086a45563d83391b6c7ab6b2c69",
+          "prompt": "French",
+          "matches_reference": true
+        },
+        {
+          "tokens": 513,
+          "seconds": 1.3647884000092745,
+          "whole_tps": 375.8824444848109,
+          "decode_tps": 405.33875473917794,
+          "sha256": "d593651da1a97d58adeec89e5a72b713be85c39c03640c0a3d4e3b2ef7ca7fab",
+          "prompt": "Structured data",
+          "matches_reference": true
+        }
+      ]
+    },
+    "Kestrel-Windows-x64-cuda-13.5-Compact-final": {
+      "checks": {
+        "layout": "Compact",
+        "ready_including_checks_s": 8.186256699991645,
+        "questions": [
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "2fca346db656187102ce806ac732e06a62df0dbb2829e511a770556d398e1a6e"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "46db1ca7f3598c26c3e6c8d99e3ed95d2b1c76db040b8f8cd29af723ee086077"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "3f39d5c348e5b79d06e842c114e6cc571583bbf44e4b0ebfda1a01ec05745d43"
+          },
+          {
+            "same": true,
+            "reference_correct": false,
+            "finish": "stop",
+            "reply_sha256": "12f5046f739628718625b87cf2088ee68f1174fbfead60aa099d3bbc4f614f0b"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "5393f44a4c0c05ae0a25bc80b83ac9d462f074625eea50658e1f20cb5f2c2704"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "4523540f1504cd17100c4835e85b7eefd49911580f8efff0599a8f283be6b9e3"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "1bad6b8cf97131fceab8543e81f7757195fbb1d36b376ee994ad1cf17699c464"
+          }
+        ],
+        "speed": {
+          "short_tps": 262.2538003775079,
+          "long_tps": 307.1160073148396,
+          "short_whole_tps": 216.19282340174607,
+          "matched": 24,
+          "total": 24
+        },
+        "complete": true
+      },
+      "samples": [
+        {
+          "tokens": 129,
+          "seconds": 0.6356743999931496,
+          "whole_tps": 202.9340807202401,
+          "decode_tps": 236.46907335529292,
+          "sha256": "1fdeb57f0718b6dde42fccd8742db242c4a169a8fe95af3d851686707044eccb",
+          "prompt": "Explanation",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.5651135999942198,
+          "whole_tps": 228.2726871222343,
+          "decode_tps": 277.96417302401136,
+          "sha256": "655beee9938430d7ae181e4a5ab3cc327395fdb67cd4f2bae952be02bc87f762",
+          "prompt": "Code",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.7174266999936663,
+          "whole_tps": 179.80931013738248,
+          "decode_tps": 207.90324702641507,
+          "sha256": "bf909afb994f7bac7ba0ebdc43c05adfd0e86a43569454cf35cc29bb5540e3e7",
+          "prompt": "Story",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.5201346999965608,
+          "whole_tps": 248.01267825594593,
+          "decode_tps": 294.601654832733,
+          "sha256": "e22e6f2650f7ac0e2e9991b670015042362c63642a897d02173c5ae89a976545",
+          "prompt": "Maths",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.7930177999951411,
+          "whole_tps": 162.6697408315304,
+          "decode_tps": 187.02294537761102,
+          "sha256": "cb8f07336d57d4f87353ba9f0d0a3f98eff234cfc66fe3ed11fc776cffceead7",
+          "prompt": "French",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.4642847999930382,
+          "whole_tps": 277.8467009945928,
+          "decode_tps": 365.3572794583578,
+          "sha256": "dc935183b82c67718f127734aa62c366c4bce84756a193d798b6f452f5625bce",
+          "prompt": "Structured data",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.6468783000018448,
+          "whole_tps": 199.41927252720043,
+          "decode_tps": 233.14863589833263,
+          "sha256": "1fdeb57f0718b6dde42fccd8742db242c4a169a8fe95af3d851686707044eccb",
+          "prompt": "Explanation",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.5710885000007693,
+          "whole_tps": 225.8844294707847,
+          "decode_tps": 267.40369810958117,
+          "sha256": "655beee9938430d7ae181e4a5ab3cc327395fdb67cd4f2bae952be02bc87f762",
+          "prompt": "Code",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.7758094999880996,
+          "whole_tps": 166.27793292293893,
+          "decode_tps": 195.14693954713712,
+          "sha256": "bf909afb994f7bac7ba0ebdc43c05adfd0e86a43569454cf35cc29bb5540e3e7",
+          "prompt": "Story",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.49846360000083223,
+          "whole_tps": 258.7952259699296,
+          "decode_tps": 299.3997969695127,
+          "sha256": "e22e6f2650f7ac0e2e9991b670015042362c63642a897d02173c5ae89a976545",
+          "prompt": "Maths",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.7250316999852657,
+          "whole_tps": 177.9232549454342,
+          "decode_tps": 194.0299412453084,
+          "sha256": "cb8f07336d57d4f87353ba9f0d0a3f98eff234cfc66fe3ed11fc776cffceead7",
+          "prompt": "French",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.42813220000243746,
+          "whole_tps": 301.30880134515826,
+          "decode_tps": 375.5482858274532,
+          "sha256": "dc935183b82c67718f127734aa62c366c4bce84756a193d798b6f452f5625bce",
+          "prompt": "Structured data",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.6074967000167817,
+          "whole_tps": 212.34683249544642,
+          "decode_tps": 240.73227749660998,
+          "sha256": "1fdeb57f0718b6dde42fccd8742db242c4a169a8fe95af3d851686707044eccb",
+          "prompt": "Explanation",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.6016416999918874,
+          "whole_tps": 214.41332939811093,
+          "decode_tps": 271.9775958455422,
+          "sha256": "655beee9938430d7ae181e4a5ab3cc327395fdb67cd4f2bae952be02bc87f762",
+          "prompt": "Code",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.6790890999836847,
+          "whole_tps": 189.96034541431936,
+          "decode_tps": 209.87597641518715,
+          "sha256": "bf909afb994f7bac7ba0ebdc43c05adfd0e86a43569454cf35cc29bb5540e3e7",
+          "prompt": "Story",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.5402603000111412,
+          "whole_tps": 238.77379107319152,
+          "decode_tps": 278.08736722957633,
+          "sha256": "e22e6f2650f7ac0e2e9991b670015042362c63642a897d02173c5ae89a976545",
+          "prompt": "Maths",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.8453300000110175,
+          "whole_tps": 152.603125404657,
+          "decode_tps": 165.4505619502485,
+          "sha256": "cb8f07336d57d4f87353ba9f0d0a3f98eff234cfc66fe3ed11fc776cffceead7",
+          "prompt": "French",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.5025658000085969,
+          "whole_tps": 256.6828065057219,
+          "decode_tps": 376.51709917107405,
+          "sha256": "dc935183b82c67718f127734aa62c366c4bce84756a193d798b6f452f5625bce",
+          "prompt": "Structured data",
+          "matches_reference": true
+        },
+        {
+          "tokens": 513,
+          "seconds": 2.189150599995628,
+          "whole_tps": 234.33746403788965,
+          "decode_tps": 245.41159406813333,
+          "sha256": "802a41d2bf69e0cb4a65253f455888e76e29731c924997840ba88db21af9f341",
+          "prompt": "Explanation",
+          "matches_reference": true
+        },
+        {
+          "tokens": 513,
+          "seconds": 1.4804880000010598,
+          "whole_tps": 346.50736784062605,
+          "decode_tps": 376.3485516828734,
+          "sha256": "4984abee6b67d4390a87603f2c4f2f5128b0442f06fd3edffb76f87c04901a6c",
+          "prompt": "Code",
+          "matches_reference": true
+        },
+        {
+          "tokens": 513,
+          "seconds": 2.279033500002697,
+          "whole_tps": 225.09541873754506,
+          "decode_tps": 238.90804093539967,
+          "sha256": "cfead179094558034755f1b92e9dd70ffc6849726d0ae4caf6020e47bf79a873",
+          "prompt": "Story",
+          "matches_reference": true
+        },
+        {
+          "tokens": 513,
+          "seconds": 1.9232549000007566,
+          "whole_tps": 266.7353141800383,
+          "decode_tps": 281.0978187468088,
+          "sha256": "4868cdac04d375e94cf4be2c8bccb6080e33f6656bb86c4c06b5c84e01719f98",
+          "prompt": "Maths",
+          "matches_reference": true
+        },
+        {
+          "tokens": 513,
+          "seconds": 2.0430174999928568,
+          "whole_tps": 251.09917071282732,
+          "decode_tps": 263.4421078250024,
+          "sha256": "2fe480730473e40029bbaecd992f28acb439c086a45563d83391b6c7ab6b2c69",
+          "prompt": "French",
+          "matches_reference": true
+        },
+        {
+          "tokens": 513,
+          "seconds": 1.2797611000132747,
+          "whole_tps": 400.8560660225403,
+          "decode_tps": 437.48793063082,
+          "sha256": "d593651da1a97d58adeec89e5a72b713be85c39c03640c0a3d4e3b2ef7ca7fab",
+          "prompt": "Structured data",
+          "matches_reference": true
+        }
+      ]
+    },
+    "Kestrel-Linux-x64-cuda-13.5-Fast-final": {
+      "checks": {
+        "layout": "Fast",
+        "ready_including_checks_s": 14.042529064999997,
+        "questions": [
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "2fca346db656187102ce806ac732e06a62df0dbb2829e511a770556d398e1a6e"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "46db1ca7f3598c26c3e6c8d99e3ed95d2b1c76db040b8f8cd29af723ee086077"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "3f39d5c348e5b79d06e842c114e6cc571583bbf44e4b0ebfda1a01ec05745d43"
+          },
+          {
+            "same": true,
+            "reference_correct": false,
+            "finish": "stop",
+            "reply_sha256": "12f5046f739628718625b87cf2088ee68f1174fbfead60aa099d3bbc4f614f0b"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "5393f44a4c0c05ae0a25bc80b83ac9d462f074625eea50658e1f20cb5f2c2704"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "4523540f1504cd17100c4835e85b7eefd49911580f8efff0599a8f283be6b9e3"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "1bad6b8cf97131fceab8543e81f7757195fbb1d36b376ee994ad1cf17699c464"
+          }
+        ],
+        "speed": {
+          "short_tps": 239.35589740674774,
+          "long_tps": 279.28639728191763,
+          "short_whole_tps": 189.59424129646132,
+          "matched": 24,
+          "total": 24
+        },
+        "complete": true
+      },
+      "samples": [
+        {
+          "tokens": 129,
+          "seconds": 0.7289410770000018,
+          "whole_tps": 176.9690364149964,
+          "decode_tps": 212.08204924280082,
+          "sha256": "1fdeb57f0718b6dde42fccd8742db242c4a169a8fe95af3d851686707044eccb",
+          "prompt": "Explanation",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.6962842130000126,
+          "whole_tps": 185.26917254692611,
+          "decode_tps": 260.192217000309,
+          "sha256": "655beee9938430d7ae181e4a5ab3cc327395fdb67cd4f2bae952be02bc87f762",
+          "prompt": "Code",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.8018028189999882,
+          "whole_tps": 160.88743634113104,
+          "decode_tps": 204.57545797732408,
+          "sha256": "bf909afb994f7bac7ba0ebdc43c05adfd0e86a43569454cf35cc29bb5540e3e7",
+          "prompt": "Story",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.7307927690000042,
+          "whole_tps": 176.5206300228174,
+          "decode_tps": 250.90610427108837,
+          "sha256": "e22e6f2650f7ac0e2e9991b670015042362c63642a897d02173c5ae89a976545",
+          "prompt": "Maths",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 1.0328541150000206,
+          "whole_tps": 124.89663169904438,
+          "decode_tps": 145.27740607191458,
+          "sha256": "cb8f07336d57d4f87353ba9f0d0a3f98eff234cfc66fe3ed11fc776cffceead7",
+          "prompt": "French",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.5918065759999536,
+          "whole_tps": 217.97662484914687,
+          "decode_tps": 325.31896507904236,
+          "sha256": "dc935183b82c67718f127734aa62c366c4bce84756a193d798b6f452f5625bce",
+          "prompt": "Structured data",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.7381243739999945,
+          "whole_tps": 174.76729470527002,
+          "decode_tps": 216.4480203461139,
+          "sha256": "1fdeb57f0718b6dde42fccd8742db242c4a169a8fe95af3d851686707044eccb",
+          "prompt": "Explanation",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.6201027029999864,
+          "whole_tps": 208.03005595026866,
+          "decode_tps": 231.9197702544776,
+          "sha256": "655beee9938430d7ae181e4a5ab3cc327395fdb67cd4f2bae952be02bc87f762",
+          "prompt": "Code",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.8320664759999659,
+          "whole_tps": 155.0356897205474,
+          "decode_tps": 199.96969209354208,
+          "sha256": "bf909afb994f7bac7ba0ebdc43c05adfd0e86a43569454cf35cc29bb5540e3e7",
+          "prompt": "Story",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.502335956999957,
+          "whole_tps": 256.80025131072,
+          "decode_tps": 295.4625720478557,
+          "sha256": "e22e6f2650f7ac0e2e9991b670015042362c63642a897d02173c5ae89a976545",
+          "prompt": "Maths",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.9713192919999756,
+          "whole_tps": 132.8090578067127,
+          "decode_tps": 156.3607046004251,
+          "sha256": "cb8f07336d57d4f87353ba9f0d0a3f98eff234cfc66fe3ed11fc776cffceead7",
+          "prompt": "French",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.49633208599999534,
+          "whole_tps": 259.9066303362084,
+          "decode_tps": 362.4871147158441,
+          "sha256": "dc935183b82c67718f127734aa62c366c4bce84756a193d798b6f452f5625bce",
+          "prompt": "Structured data",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.6465131589999942,
+          "whole_tps": 199.53190156180744,
+          "decode_tps": 230.41889434933665,
+          "sha256": "1fdeb57f0718b6dde42fccd8742db242c4a169a8fe95af3d851686707044eccb",
+          "prompt": "Explanation",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.7197939739999697,
+          "whole_tps": 179.21794938506312,
+          "decode_tps": 242.6190728918677,
+          "sha256": "655beee9938430d7ae181e4a5ab3cc327395fdb67cd4f2bae952be02bc87f762",
+          "prompt": "Code",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.7528844039999854,
+          "whole_tps": 171.34104427537392,
+          "decode_tps": 191.4221921131066,
+          "sha256": "bf909afb994f7bac7ba0ebdc43c05adfd0e86a43569454cf35cc29bb5540e3e7",
+          "prompt": "Story",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.5247969979999993,
+          "whole_tps": 245.8093329261006,
+          "decode_tps": 295.4189294294953,
+          "sha256": "e22e6f2650f7ac0e2e9991b670015042362c63642a897d02173c5ae89a976545",
+          "prompt": "Maths",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.7668512540000165,
+          "whole_tps": 168.22036780551085,
+          "decode_tps": 184.47445677316702,
+          "sha256": "cb8f07336d57d4f87353ba9f0d0a3f98eff234cfc66fe3ed11fc776cffceead7",
+          "prompt": "French",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.5470241190000138,
+          "whole_tps": 235.82141174290112,
+          "decode_tps": 318.3842001840659,
+          "sha256": "dc935183b82c67718f127734aa62c366c4bce84756a193d798b6f452f5625bce",
+          "prompt": "Structured data",
+          "matches_reference": true
+        },
+        {
+          "tokens": 513,
+          "seconds": 2.2362221070000032,
+          "whole_tps": 229.40476189469996,
+          "decode_tps": 240.3609169393417,
+          "sha256": "802a41d2bf69e0cb4a65253f455888e76e29731c924997840ba88db21af9f341",
+          "prompt": "Explanation",
+          "matches_reference": true
+        },
+        {
+          "tokens": 513,
+          "seconds": 1.468393357000025,
+          "whole_tps": 349.36142795420676,
+          "decode_tps": 373.368336614891,
+          "sha256": "4984abee6b67d4390a87603f2c4f2f5128b0442f06fd3edffb76f87c04901a6c",
+          "prompt": "Code",
+          "matches_reference": true
+        },
+        {
+          "tokens": 513,
+          "seconds": 2.7099003180000523,
+          "whole_tps": 189.3058562311258,
+          "decode_tps": 195.78601200718902,
+          "sha256": "cfead179094558034755f1b92e9dd70ffc6849726d0ae4caf6020e47bf79a873",
+          "prompt": "Story",
+          "matches_reference": true
+        },
+        {
+          "tokens": 513,
+          "seconds": 1.9770360210000035,
+          "whole_tps": 259.47933904639723,
+          "decode_tps": 272.9615582692958,
+          "sha256": "4868cdac04d375e94cf4be2c8bccb6080e33f6656bb86c4c06b5c84e01719f98",
+          "prompt": "Maths",
+          "matches_reference": true
+        },
+        {
+          "tokens": 513,
+          "seconds": 2.8166056860000026,
+          "whole_tps": 182.1341207077289,
+          "decode_tps": 193.746234814382,
+          "sha256": "2fe480730473e40029bbaecd992f28acb439c086a45563d83391b6c7ab6b2c69",
+          "prompt": "French",
+          "matches_reference": true
+        },
+        {
+          "tokens": 513,
+          "seconds": 1.3776738680000449,
+          "whole_tps": 372.3667929803422,
+          "decode_tps": 399.4953250464062,
+          "sha256": "d593651da1a97d58adeec89e5a72b713be85c39c03640c0a3d4e3b2ef7ca7fab",
+          "prompt": "Structured data",
+          "matches_reference": true
+        }
+      ]
+    },
+    "Kestrel-Linux-x64-cuda-13.5-Compact-final": {
+      "checks": {
+        "layout": "Compact",
+        "ready_including_checks_s": 13.06478292700001,
+        "questions": [
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "2fca346db656187102ce806ac732e06a62df0dbb2829e511a770556d398e1a6e"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "46db1ca7f3598c26c3e6c8d99e3ed95d2b1c76db040b8f8cd29af723ee086077"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "3f39d5c348e5b79d06e842c114e6cc571583bbf44e4b0ebfda1a01ec05745d43"
+          },
+          {
+            "same": true,
+            "reference_correct": false,
+            "finish": "stop",
+            "reply_sha256": "12f5046f739628718625b87cf2088ee68f1174fbfead60aa099d3bbc4f614f0b"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "5393f44a4c0c05ae0a25bc80b83ac9d462f074625eea50658e1f20cb5f2c2704"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "4523540f1504cd17100c4835e85b7eefd49911580f8efff0599a8f283be6b9e3"
+          },
+          {
+            "same": true,
+            "reference_correct": true,
+            "finish": "stop",
+            "reply_sha256": "1bad6b8cf97131fceab8543e81f7757195fbb1d36b376ee994ad1cf17699c464"
+          }
+        ],
+        "speed": {
+          "short_tps": 264.9678373788466,
+          "long_tps": 299.55224284987696,
+          "short_whole_tps": 221.45428267581522,
+          "matched": 24,
+          "total": 24
+        },
+        "complete": true
+      },
+      "samples": [
+        {
+          "tokens": 129,
+          "seconds": 0.6830432089999476,
+          "whole_tps": 188.86067279531343,
+          "decode_tps": 245.78847213661228,
+          "sha256": "1fdeb57f0718b6dde42fccd8742db242c4a169a8fe95af3d851686707044eccb",
+          "prompt": "Explanation",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.572733640000024,
+          "whole_tps": 225.23559119033865,
+          "decode_tps": 279.4412049155454,
+          "sha256": "655beee9938430d7ae181e4a5ab3cc327395fdb67cd4f2bae952be02bc87f762",
+          "prompt": "Code",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.7664201270000035,
+          "whole_tps": 168.31499520366773,
+          "decode_tps": 208.01170065816203,
+          "sha256": "bf909afb994f7bac7ba0ebdc43c05adfd0e86a43569454cf35cc29bb5540e3e7",
+          "prompt": "Story",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.5832694929999889,
+          "whole_tps": 221.1670617924851,
+          "decode_tps": 295.7786835999963,
+          "sha256": "e22e6f2650f7ac0e2e9991b670015042362c63642a897d02173c5ae89a976545",
+          "prompt": "Maths",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.8224766150000278,
+          "whole_tps": 156.84336508460564,
+          "decode_tps": 187.7636759433658,
+          "sha256": "cb8f07336d57d4f87353ba9f0d0a3f98eff234cfc66fe3ed11fc776cffceead7",
+          "prompt": "French",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.5136026870000023,
+          "whole_tps": 251.16691026968755,
+          "decode_tps": 348.78049445084787,
+          "sha256": "dc935183b82c67718f127734aa62c366c4bce84756a193d798b6f452f5625bce",
+          "prompt": "Structured data",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.6511747620000392,
+          "whole_tps": 198.10350082332005,
+          "decode_tps": 251.82920471156703,
+          "sha256": "1fdeb57f0718b6dde42fccd8742db242c4a169a8fe95af3d851686707044eccb",
+          "prompt": "Explanation",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.5279284110000049,
+          "whole_tps": 244.35131224638488,
+          "decode_tps": 276.8477423931757,
+          "sha256": "655beee9938430d7ae181e4a5ab3cc327395fdb67cd4f2bae952be02bc87f762",
+          "prompt": "Code",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.6884432520000132,
+          "whole_tps": 187.37927872085166,
+          "decode_tps": 210.05438439295924,
+          "sha256": "bf909afb994f7bac7ba0ebdc43c05adfd0e86a43569454cf35cc29bb5540e3e7",
+          "prompt": "Story",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.5157502879999925,
+          "whole_tps": 250.1210430734687,
+          "decode_tps": 288.53393204124234,
+          "sha256": "e22e6f2650f7ac0e2e9991b670015042362c63642a897d02173c5ae89a976545",
+          "prompt": "Maths",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.742660294000018,
+          "whole_tps": 173.69987468321133,
+          "decode_tps": 191.43736558255287,
+          "sha256": "cb8f07336d57d4f87353ba9f0d0a3f98eff234cfc66fe3ed11fc776cffceead7",
+          "prompt": "French",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.4590993269999899,
+          "whole_tps": 280.9849468587935,
+          "decode_tps": 372.17416587918876,
+          "sha256": "dc935183b82c67718f127734aa62c366c4bce84756a193d798b6f452f5625bce",
+          "prompt": "Structured data",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.6340757159999839,
+          "whole_tps": 203.44573486236976,
+          "decode_tps": 230.40893986686683,
+          "sha256": "1fdeb57f0718b6dde42fccd8742db242c4a169a8fe95af3d851686707044eccb",
+          "prompt": "Explanation",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.5183942529999968,
+          "whole_tps": 248.84535130060712,
+          "decode_tps": 285.109065354571,
+          "sha256": "655beee9938430d7ae181e4a5ab3cc327395fdb67cd4f2bae952be02bc87f762",
+          "prompt": "Code",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.6994412829999987,
+          "whole_tps": 184.43292258458274,
+          "decode_tps": 203.20137414929266,
+          "sha256": "bf909afb994f7bac7ba0ebdc43c05adfd0e86a43569454cf35cc29bb5540e3e7",
+          "prompt": "Story",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.4978971950000073,
+          "whole_tps": 259.08962993856215,
+          "decode_tps": 301.624293951726,
+          "sha256": "e22e6f2650f7ac0e2e9991b670015042362c63642a897d02173c5ae89a976545",
+          "prompt": "Maths",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.7555702639999708,
+          "whole_tps": 170.73197046834147,
+          "decode_tps": 188.61279708357463,
+          "sha256": "cb8f07336d57d4f87353ba9f0d0a3f98eff234cfc66fe3ed11fc776cffceead7",
+          "prompt": "French",
+          "matches_reference": true
+        },
+        {
+          "tokens": 129,
+          "seconds": 0.4319202670000095,
+          "whole_tps": 298.6662350808307,
+          "decode_tps": 381.10890782523774,
+          "sha256": "dc935183b82c67718f127734aa62c366c4bce84756a193d798b6f452f5625bce",
+          "prompt": "Structured data",
+          "matches_reference": true
+        },
+        {
+          "tokens": 513,
+          "seconds": 2.086595848999991,
+          "whole_tps": 245.85498923802479,
+          "decode_tps": 253.57455933991372,
+          "sha256": "802a41d2bf69e0cb4a65253f455888e76e29731c924997840ba88db21af9f341",
+          "prompt": "Explanation",
+          "matches_reference": true
+        },
+        {
+          "tokens": 513,
+          "seconds": 1.486659503999988,
+          "whole_tps": 345.06892709442104,
+          "decode_tps": 368.27034495854446,
+          "sha256": "4984abee6b67d4390a87603f2c4f2f5128b0442f06fd3edffb76f87c04901a6c",
+          "prompt": "Code",
+          "matches_reference": true
+        },
+        {
+          "tokens": 513,
+          "seconds": 2.382998160999989,
+          "whole_tps": 215.2750297485447,
+          "decode_tps": 224.46984344105257,
+          "sha256": "cfead179094558034755f1b92e9dd70ffc6849726d0ae4caf6020e47bf79a873",
+          "prompt": "Story",
+          "matches_reference": true
+        },
+        {
+          "tokens": 513,
+          "seconds": 1.8589398639999786,
+          "whole_tps": 275.9637414500063,
+          "decode_tps": 291.10442859668905,
+          "sha256": "4868cdac04d375e94cf4be2c8bccb6080e33f6656bb86c4c06b5c84e01719f98",
+          "prompt": "Maths",
+          "matches_reference": true
+        },
+        {
+          "tokens": 513,
+          "seconds": 2.1355620440000394,
+          "whole_tps": 240.21779252037996,
+          "decode_tps": 251.18330886912563,
+          "sha256": "2fe480730473e40029bbaecd992f28acb439c086a45563d83391b6c7ab6b2c69",
+          "prompt": "French",
+          "matches_reference": true
+        },
+        {
+          "tokens": 513,
+          "seconds": 1.3508666410000387,
+          "whole_tps": 379.75621310792684,
+          "decode_tps": 408.7109718939363,
+          "sha256": "d593651da1a97d58adeec89e5a72b713be85c39c03640c0a3d4e3b2ef7ca7fab",
+          "prompt": "Structured data",
+          "matches_reference": true
+        }
+      ]
+    },
+    "docker": {
+      "test": "docker",
+      "web": true,
+      "reply": "54",
+      "finish": "stop",
+      "match": true
+    },
+    "linux-cuda-13.5-16": {
+      "requested_layers": 16,
+      "reply": "54",
+      "match": true,
+      "buffers": [
+        "4056.01"
+      ]
+    },
+    "win-cuda-13.5-16": {
+      "requested_layers": 16,
+      "reply": "54",
+      "match": true,
+      "buffers": [
+        "4056.01"
+      ]
+    }
+  }
+}

@@ -1,10 +1,12 @@
 # Kestrel by DudZ
 
-[Download the model and Windows runtime](https://huggingface.co/jamescaden/Kestrel/tree/main) · [Installation](https://huggingface.co/jamescaden/Kestrel/blob/main/SETUP.md) · [Report a benchmark](https://github.com/skidneydudz/Kestrel/issues/new?template=benchmark.md)
+**[Download runtime 2.3 for Windows, Linux or Docker](https://github.com/skidneydudz/Kestrel/releases/tag/v2.3)** · [Choose one model](https://huggingface.co/jamescaden/Kestrel/tree/main) · [Installation and measured speeds](./PORTABLE.md)
 
-Kestrel 2.2 runs a fine-tuned, mixed-precision derivative of **Qwen4-35B-A3B** locally on Windows. Choose one model file and the Windows runtime ZIP. Both variants contain the same Kestrel 1.8 text weights and draft head. Neither needs a reference model. The compression encoder stays private.
+Kestrel runs a fine-tuned, mixed-precision derivative of Qwen4-35B-A3B locally. Runtime 2.3 reads the same Fast and Compact files as 2.2. It adds x64 CUDA packages and adjustable GPU offload. No separate base model is required. The compression encoder remains private.
 
-## Which file should I download?
+The portable CUDA tests ran on an RTX 5090 with Windows 11 and Ubuntu 24.04 under WSL2. All four model and operating system combinations matched 12/12 reference replies and 24/24 output hashes. [Inspect the measurements](./portable-results.json) or [submit your own](https://github.com/skidneydudz/Kestrel/issues/new?template=benchmark.md).
+
+## Original Windows 2.2 measurements
 
 | RTX 5090 results | Fast | Compact | Original Kestrel 1.8 |
 |---|---:|---:|---:|
@@ -19,7 +21,7 @@ Kestrel 2.2 runs a fine-tuned, mixed-precision derivative of **Qwen4-35B-A3B** l
 
 These are local development medians over three fresh server processes on one RTX 5090 with an SSD, a 4,096-token context and a single slot. Readiness excludes downloads, verification and first generation. Hard drives can be much slower. The custom CUDA backend targets SM120a. Other hardware is unverified.
 
-## Start a local chat
+## Original Windows 2.2 setup
 
 1. Open [Hugging Face](https://huggingface.co/jamescaden/Kestrel/tree/main) and download `Kestrel-Windows.zip` plus **one** `.kz` file. See the [signed download check](https://huggingface.co/jamescaden/Kestrel/blob/main/SETUP.md) before running the software.
 2. Extract the ZIP to a writable SSD folder and put the model beside `Run-Kestrel.cmd`.
@@ -41,7 +43,7 @@ Both layouts reconstructed the same **already quantized** GGUF byte for byte in 
 
 These results do not establish preservation relative to full-precision Qwen. Some questions were used during development. Pretraining overlap is unknown. See [methods and limitations](https://huggingface.co/jamescaden/Kestrel/blob/main/BENCHMARKS.md).
 
-## Private download check
+## Original 2.2 private download check
 
 Before publication, DudZ downloaded the private Hub revision into a fresh folder and verified all 14 files. Each layout was launched separately with the downloaded runtime. Each reproduced 12/12 reference replies and 24/24 benchmark hashes. See the [single-run timings](./download-test.json). These checks were performed by the developer.
 
@@ -66,4 +68,4 @@ The benchmark makes two warm-up requests, three rounds of six 129-token outputs,
 DudZ is the derivative author. The base model is [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B). The inference runtime builds on [llama.cpp](https://github.com/ggml-org/llama.cpp/tree/b13007). Development and release preparation used AI assistance. Measurements are self-reported. This repository contains the public benchmark and documentation. Runtime licences and third-party notices accompany the downloads.
 
 
-The detached SHA256SUMS.sig signs SHA256SUMS using the self-issued DudZ RSA project certificate. Check its fingerprint against the model card. This verifies file integrity and does not independently establish identity.
+The release downloads have their own checksum list. Keep them in a separate folder from this benchmark checkout. In this checkout, the detached SHA256SUMS.sig signs SHA256SUMS using the self-issued DudZ RSA project certificate. Check its fingerprint against the model card. This verifies file integrity and does not independently establish identity.
