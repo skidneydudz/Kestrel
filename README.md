@@ -1,5 +1,9 @@
 # Kestrel by DudZ
 
+**New smaller model** · [Kestrel Osmium 1.5B](https://huggingface.co/jamescaden/Kestrel-Osmium-1.5B) is a separate DeepSeek and Qwen blend. Its 2.305 GB Compact and 2.318 GB Quick files use a dedicated Windows NVIDIA runtime. Choose that release for the smaller model. The downloads below remain the larger Qwen4-based Kestrel.
+
+[Python Hub client and usage](https://github.com/skidneydudz/Kestrel/tree/main/integration) · [How to identify .kz and .dosm files](https://github.com/skidneydudz/Kestrel/blob/main/integration/FORMAT.md)
+
 **[Download runtime 2.3 for Windows, Linux or Docker](https://github.com/skidneydudz/Kestrel/releases/tag/v2.3)** · [Choose one model](https://huggingface.co/jamescaden/Kestrel/tree/main) · [Installation and measured speeds](./PORTABLE.md)
 
 Kestrel runs a fine-tuned, mixed-precision derivative of Qwen4-35B-A3B locally. Runtime 2.3 reads the same Fast and Compact files as 2.2. It adds x64 CUDA packages and adjustable GPU offload. No separate base model is required. The compression encoder remains private.
